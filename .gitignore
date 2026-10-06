@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+src/scape_nohup.log
+src/scape_experiment_error.txt
+src/scape_experiment_output.txt
+src/scape_experiment.pid
+/docs
